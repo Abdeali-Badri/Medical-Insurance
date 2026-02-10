@@ -6,9 +6,9 @@ app = Flask(__name__)
 
 try:
     model = pickle.load(open('model.pkl', 'rb'))
-    print("✅ Model loaded successfully")
+    print(" Model loaded successfully")
 except Exception as e:
-    print(f"❌ Model load error: {e}")
+    print(f" Model load error: {e}")
     model = None
 
 
